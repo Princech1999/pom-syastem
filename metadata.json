@@ -1,0 +1,8 @@
+{
+  "name": "Remix POMS - Plant Operations Management System",
+  "description": "Production-grade Plant Operations Management System \u0026 MIS ERP for manufacturing operations, machine monitoring, production logsheets, manpower, gate entry, loading/unloading, tasks, and executive dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
